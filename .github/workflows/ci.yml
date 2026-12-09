@@ -64,7 +64,7 @@ jobs:
         run: flutter build apk --release
 
       - name: Upload APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: zengraph-apk
           path: build/app/outputs/flutter-apk/app-release.apk
@@ -89,7 +89,7 @@ jobs:
         run: flutter build web --release --no-web-resources-cdn --web-content-hash
 
       - name: Upload web bundle
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: zengraph-web
           path: build/web
