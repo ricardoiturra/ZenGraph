@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest a capability or a change in behaviour
+title: '[feat] '
+labels: ['enhancement', 'triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the roadmap in the README first. Requests that fit the project scope (local-first,
+        no accounts, no cloud, no AI) are the ones we can accept.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the situation you are in, not only the solution you imagine.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This works fully offline, without accounts or telemetry
+          required: true
+        - label: This does not require assets or code from another proprietary app
+          required: true
